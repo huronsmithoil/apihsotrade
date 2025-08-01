@@ -1,0 +1,32 @@
+{
+    "free": {
+        "id": 0,
+        "name": "Free",
+        "workspaces": 0,
+        "region": 0
+    },
+    "starter": {
+        "id": 1,
+        "name": "Starer",
+        "workspaces": 3,
+        "region": 1
+    },
+    "pro": {
+        "id": 2,
+        "name": "pro",
+        "workspaces": 5,
+        "region": 2
+    },
+    "enterprise": {
+        "id": 3,
+        "name": "Enterprise",
+        "workspaces": 8,
+        "region": null
+    },
+    "primium_enterprise": {
+        "id": 4,
+        "name": "Premium",
+        "workspaces": null,
+        "region": null
+    }
+}

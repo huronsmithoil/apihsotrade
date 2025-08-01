@@ -13,19 +13,34 @@ return [
     | a conventional file to locate the various service credentials.
     |
     */
+    'microsoft' => [
+        'client_id' => env('MICROSOFT_CLIENT_ID'),
+        'client_secret' => env('MICROSOFT_CLIENT_SECRET'),
+        'redirect' => env('MICROSOFT_REDIRECT_URI'),
+    ],
+
+    'n8n' => [
+        'webhook_url' => env('N8N_WEBHOOK_URL', 'https://huronsmithoil.app.n8n.cloud/webhook/...'),
+    ],
+
+    'odoo' => [
+        'db'   => env('ODOO_DB'),
+        'uid'  => env('ODOO_UID'),
+        'pass' => env('ODOO_PASSWORD'),
+    ],
 
     'postmark' => [
         'token' => env('POSTMARK_TOKEN'),
-    ],
-
-    'resend' => [
-        'key' => env('RESEND_KEY'),
     ],
 
     'ses' => [
         'key' => env('AWS_ACCESS_KEY_ID'),
         'secret' => env('AWS_SECRET_ACCESS_KEY'),
         'region' => env('AWS_DEFAULT_REGION', 'us-east-1'),
+    ],
+
+    'resend' => [
+        'key' => env('RESEND_KEY'),
     ],
 
     'slack' => [
